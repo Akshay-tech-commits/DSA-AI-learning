@@ -1,0 +1,8 @@
+{
+  "name": "DSA Mentor AI",
+  "description": "An AI-powered interview preparation platform. Practice 1,200+ algorithm challenges across 20+ topics with a teacher-guided AI solver, dynamic debugger, community discussion, and daily challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
